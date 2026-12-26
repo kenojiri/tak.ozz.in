@@ -1,0 +1,42 @@
+// Bootstrap 5.3.9 のカスタムテーマ。theme.css はこのファイルから生成する(README.md 参照)。
+
+// Options
+$enable-shadows: true;
+
+// Colors
+$primary:   #1A3959;
+$secondary: #4f70ce;
+$light:     #f3f3f3;
+$dark:      #151515;
+$info:      #ccc;
+$success:   #28a745;
+$warning:   #ffc107;
+$danger:    #dc3545;
+
+$body-bg: white;
+$body-color: #333;
+
+// Links(Bootstrap 4 と同じく、ホバー時のみ下線)
+$link-color: $primary;
+$link-decoration: none;
+$link-hover-decoration: underline;
+
+// Fonts
+$font-family-base: Courier New, Courier, monospace;
+$headings-font-family: $font-family-base;
+$display-font-family: $font-family-base;
+$lead-font-size: 1.30rem;
+
+// Layout
+$spacer: 1.5rem;
+
+// Bootstrap 4 と同じ余白・最大幅を維持
+$grid-gutter-width: 30px;
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px
+);
+
+@import "bootstrap/scss/bootstrap";
